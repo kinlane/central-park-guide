@@ -1569,10 +1569,45 @@ def _write_event_md(eid, name, date_str, time_str, end_time_str, location,
 
 # ── Source 7: NYC Parks Department (nycparks-events.json) ─────────────
 nycparks_created = nycparks_updated = nycparks_skipped = 0
+nycparks_deduped = 0
+_nycparks_seen = {}
 if os.path.exists(NYCPARKS_CACHE_PATH):
     with open(NYCPARKS_CACHE_PATH) as f:
         nycparks_data = json.load(f)
-    for rec in nycparks_data.get('events', []):
+    # nycgovparks.org sometimes lists one event at two URLs that differ only by
+    # a trailing digit, e.g. .../birding-winter-waterfowl and
+    # .../birding-winter-waterfowl1 (seen 2026-12-06). Our id is derived from
+    # the URL path, so the (event_id, date) dedupe cannot see them as one and
+    # both render.
+    #
+    # Deduping is scoped to THIS SOURCE and keyed on title+date+time+location
+    # on purpose. The same key across the permit feed is NOT a duplicate: on
+    # 2026-12-05 the catalog held four distinct "Celebration" permits at 13:00
+    # and two distinct "Softball (Little League)" permits at 15:00 on
+    # 2027-04-28 — different couples, different games, different permit ids. A
+    # global rule on this key would have deleted twenty-odd real bookings.
+    #
+    # Sorted so the shortest id wins deterministically, which prefers the
+    # clean URL over its trailing-digit twin and keeps re-runs idempotent.
+    _nycparks_records = sorted(
+        nycparks_data.get('events', []),
+        key=lambda r: (len(str(r.get('id', ''))), str(r.get('id', ''))),
+    )
+    for rec in _nycparks_records:
+        _dk = (re.sub(r'[^a-z0-9]', '', (rec.get('title') or '').lower()),
+               (rec.get('start_date') or '')[:16],
+               re.sub(r'[^a-z0-9]', '', (rec.get('location') or '').lower()))
+        if _dk in _nycparks_seen:
+            nycparks_deduped += 1
+            print(f"  nycparks dedupe: {rec.get('id')} duplicates "
+                  f"{_nycparks_seen[_dk]} — same title, start and location")
+            for _k in [k for k in existing_by_key if k[0] == rec.get('id')]:
+                for _info in existing_by_key.pop(_k):
+                    if os.path.exists(_info['path']):
+                        os.remove(_info['path'])
+                        print(f"    removed {_info['fname']}")
+            continue
+        _nycparks_seen[_dk] = rec.get('id')
         start_iso = rec.get('start_date') or ''
         end_iso = rec.get('end_date') or ''
         if 'T' not in start_iso:
@@ -2179,6 +2214,8 @@ else:
 print(f"\nNYC Parks Dept (nycparks-events.json):")
 if os.path.exists(NYCPARKS_CACHE_PATH):
     print(f"  Created: {nycparks_created}, Updated: {nycparks_updated}, Skipped: {nycparks_skipped}")
+    if nycparks_deduped:
+        print(f"  Deduped (same event listed at two nycgovparks URLs): {nycparks_deduped}")
 else:
     print(f"  Cache missing — run fetch_nycparks_events.py before merging.")
 

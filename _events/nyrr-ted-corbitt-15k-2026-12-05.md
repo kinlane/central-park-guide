@@ -36,4 +36,4 @@ New York Road Runners' 15K in Central Park honoring the life and legacy of Ted C
 
 ## Route Impact
 
-The 18th annual running of the race honoring Ted Corbitt (1919–2007), the NYRR founding president the park's 6.02-mile loop is named for. Roughly a loop and a half of the drives from 8 AM on a Saturday morning. Start line and course map are published closer to race day.
+The 18th annual running of the race honoring Ted Corbitt (1919–2007), the NYRR founding president the park's 6.02-mile loop is named for. Roughly a loop and a half of the drives from 8 AM on a Saturday morning. The city permit covers West Drive, East Drive, the 102nd Street cross drive and both the Upper and Lower Loops, and holds them until 11 AM — half an hour past the race finish. Treat the drives as unreliable 8–11.

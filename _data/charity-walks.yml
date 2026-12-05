@@ -408,6 +408,17 @@ walks:
     organizer: "New York Road Runners"
     source_url: "https://events.nyrr.org/nyrr-ted-corbitt-15k"
     recurrence: "Early December"
+    # Open Data carries this race as permit 892914, which produced a second
+    # event for 2026-12-05 under a different id namespace ("Ted Corbitt 15K").
+    # Claim it so the merge drops the permit-generated file and this editorial
+    # entry stands alone. Re-check each year: the permit id changes annually.
+    #
+    # The permit's footprint read "102nd Street Cross Drive, West Drive, East
+    # Drive, Upper Loop, Lower Loop" and ran 08:00-11:00 — half an hour past
+    # the race finish, which is breakdown. Folded into route_impact below so
+    # claiming the permit loses nothing.
+    supersedes_permit_ids:
+      - "892914"
     dates:
       "2026": "2026-12-05"
     start_time: "08:00"
@@ -419,8 +430,10 @@ walks:
     route_impact: >
       The 18th annual running of the race honoring Ted Corbitt (1919–2007), the
       NYRR founding president the park's 6.02-mile loop is named for. Roughly a
-      loop and a half of the drives from 8 AM on a Saturday morning. Start line
-      and course map are published closer to race day.
+      loop and a half of the drives from 8 AM on a Saturday morning. The city
+      permit covers West Drive, East Drive, the 102nd Street cross drive and
+      both the Upper and Lower Loops, and holds them until 11 AM — half an hour
+      past the race finish. Treat the drives as unreliable 8–11.
     audience_relevance:
       - runners
       - cyclists

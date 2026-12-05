@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-08T23:08:17+00:00",
+  "fetched_at": "2026-12-05T14:12:28+00:00",
   "races": {
     "2023nyrrmanhattan10k": {
       "boroughs": [
@@ -443,6 +443,22 @@
         "https://www.nyrr.org/races/2026/tcsnycmarathonopeningceremony",
         "https://www.nyrr.org/races/tcsnycmarathonopeningceremony"
       ],
+      "year": 2026
+    },
+    "2026tedcorbitt15k": {
+      "candidate_title": "Ted Corbitt 15k",
+      "course_text": "Naumburg Bandshell, West 72nd Street, New York, NY, USA",
+      "date": "December 5, 2026 8:00 AM",
+      "description": "Run to honor Ted Corbitt, the father of American long-distance running, on Saturday, December 5!",
+      "distance": "15K",
+      "fetch_source": "wayback",
+      "fetched_at": "2026-12-05T14:12:26+00:00",
+      "location": "Central Park",
+      "parsed": true,
+      "race_photo": "https://web.archive.org/web/20261116061450/https://s3.amazonaws.com/hakuapps/prod/302f10e3d024505b156b88a8a8a58f185d454b97.png",
+      "slug": "tedcorbitt15k",
+      "source_url": "https://events.nyrr.org/nyrr-ted-corbitt-15k",
+      "title": "NYRR Ted Corbitt 15K",
       "year": 2026
     }
   }

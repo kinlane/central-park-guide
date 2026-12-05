@@ -1,26 +1,5 @@
 [
   {
-    "title": "30th Annual Central Park Holiday Lighting",
-    "url": "https://www.centralpark.com/events/central-park-holiday-lighting/",
-    "source": "centralpark.com",
-    "description": "The whole family can enjoy a festive evening of carols, refreshments and a dazzling display of floating holiday lights on the Harlem Meer.",
-    "location": "Charles A. Dana Discovery Center",
-    "coordinates": {
-      "lat": 40.7970789440131,
-      "lng": -73.9514760598962
-    },
-    "tags": [
-      "Charles A. Dana Discovery Center",
-      "Free Events",
-      "Harlem Meer",
-      "Holidays",
-      "Winter"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/10930/download/annual-holiday-lighting-harlem-meer.jpg?cb=b128d0c638457ea1085ab3132ab7cc36",
-    "start_date": "2026-12-03T17:30:00",
-    "end_date": "2026-12-03T19:30:00"
-  },
-  {
     "title": "Bird Watching with Birding Bob",
     "url": "https://www.centralpark.com/events/bird-watching-with-birding-bob/",
     "source": "centralpark.com",
@@ -86,25 +65,6 @@
     "image_url": "https://www.centralpark.com/downloads/8118/download/FitToursNYC%20jump.jpg?cb=97cd3b0a82b07ecadaaaffb3dc4fe703"
   },
   {
-    "title": "Central Park Model Yacht Club Races",
-    "url": "https://www.centralpark.com/events/central-park-model-yacht-club-races/",
-    "source": "centralpark.com",
-    "description": "The Central Park Model Yacht Club welcomes model sailboat owners to race and spectators to enjoy watching on Saturdays at Conservatory Water.",
-    "location": "Conservatory Water",
-    "coordinates": {
-      "lat": 40.7739973219795,
-      "lng": -73.9667644259567
-    },
-    "tags": [
-      "Conservatory Water",
-      "Free Events",
-      "Model Sailboats",
-      "Races",
-      "Summer Activities"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/8929/download/model-sailboats.jpg?cb=22f9df28e3d9abe5666870363704333a"
-  },
-  {
     "title": "Central Park Zoo 4-D Theater",
     "url": "https://www.centralpark.com/events/central-park-zoo-4D-theater/",
     "source": "centralpark.com",
@@ -147,6 +107,28 @@
     "image_url": "https://www.centralpark.com/downloads/8394/download/Snow%20Leopards.jpg?cb=f52afeb0b3e5b5d9f19123735a4da10c"
   },
   {
+    "title": "Chanukah on Ice",
+    "url": "https://www.centralpark.com/events/chanukah-on-ice/",
+    "source": "centralpark.com",
+    "description": "Skate at Wollman Rink on the fifth night of Chanukah, Tuesday, December 8, 2026, with live Jewish music, a dreidel mascot, unlimited hot drinks and an ice menorah lighting. Tickets are sold online only.",
+    "location": "Wollman Rink",
+    "coordinates": {
+      "lat": 40.7678877312757,
+      "lng": -73.974401746967
+    },
+    "tags": [
+      "Chanukah",
+      "Hanukkah",
+      "Holidays",
+      "Ice Skating",
+      "Winter",
+      "Wollman Rink"
+    ],
+    "image_url": "https://www.centralpark.com/downloads/10929/download/skaters-ice-menorah-chanukah-on-ice-wollman-rink-central-park.jpg?cb=c6b6e61442969cf71eaebcf4f441870d",
+    "start_date": "2026-12-08T17:30:00",
+    "end_date": "2026-12-08T21:00:00"
+  },
+  {
     "title": "Children's Programs at Central Park Zoo",
     "url": "https://www.centralpark.com/events/childrens-programs-at-central-park-zoo/",
     "source": "centralpark.com",
@@ -166,6 +148,26 @@
       "Winter Activities"
     ],
     "image_url": "https://www.centralpark.com/downloads/7731/download/Red%20Panda.jpg?cb=5819a3042515f77fa3e82def5c36fcb3"
+  },
+  {
+    "title": "Christmas Tree and Nativity Scene at the Met Museum",
+    "url": "https://www.centralpark.com/events/christmas-tree-and-neapolitan-baroque-nativity-scene-at-met-museum/",
+    "source": "centralpark.com",
+    "description": "The Met's 20-foot Christmas tree and 18th-century Neapolitan Nativity scene are on view in the Medieval Sculpture Hall through January 6, 2027, free with museum admission.",
+    "location": "Metropolitan Museum of Art",
+    "coordinates": {
+      "lat": 40.7796148144731,
+      "lng": -73.9632187339416
+    },
+    "tags": [
+      "Christmas",
+      "Christmas Tree",
+      "Holidays",
+      "Metropolitan Museum Of Art",
+      "Winter Activities",
+      "Winter Attractions"
+    ],
+    "image_url": "https://www.centralpark.com/downloads/10939/download/met-christmas-tree-nativity-scene.jpg?cb=81dce2a9d4ee8151d3ce02c468bd9fb8"
   },
   {
     "title": "City Girls Who Walk",
@@ -206,9 +208,7 @@
       "Winter Activities",
       "Winter Attractions"
     ],
-    "image_url": "https://www.centralpark.com/downloads/10932/download/columbus-circle-holiday-market-2025.jpg?cb=6d9cdad353bc55fdebf9aa88c3d01a12",
-    "start_date": "2026-12-01T00:00:00",
-    "end_date": "2026-12-02T00:00:00"
+    "image_url": "https://www.centralpark.com/downloads/10932/download/columbus-circle-holiday-market-2025.jpg?cb=6d9cdad353bc55fdebf9aa88c3d01a12"
   },
   {
     "title": "Fishing at the Harlem Meer",
@@ -306,25 +306,24 @@
     "image_url": "https://www.centralpark.com/downloads/10909/download/ice-skating-wollman-fall.jpg?cb=d11cae5c706e4c1059d310759915b3a5"
   },
   {
-    "title": "Macy's Thanksgiving Day Parade",
-    "url": "https://www.centralpark.com/events/macys-thanksgiving-day-parade/",
+    "title": "Lighting of the World's Largest Menorah",
+    "url": "https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/",
     "source": "centralpark.com",
-    "description": "The Macy's Thanksgiving Day parade is a New York holiday tradition like no other! Get information on this year's lineup, parade route and road closures.",
-    "location": "Central Park West & 77th Street",
+    "description": "The World's Largest Menorah is lit each night of Hanukkah, December 4 to 11, 2026, at Grand Army Plaza on Fifth Avenue and 59th Street. Free and open to the public.",
+    "location": "Grand Army Plaza",
     "coordinates": {
-      "lat": 40.7794835771761,
-      "lng": -73.9735836451925
+      "lat": 40.7641021981497,
+      "lng": -73.9736371190645
     },
     "tags": [
-      "Fall",
+      "Chanukah",
       "Free Events",
+      "Grand Army Plaza",
+      "Hanukkah",
       "Holidays",
-      "Parades",
-      "Thanksgiving"
+      "Winter"
     ],
-    "image_url": "https://www.centralpark.com/downloads/11048/download/street-march-macys-thanksgiving-parade.jpeg?cb=4ecc52e08d2530e484a4929f66e7507d",
-    "start_date": "2026-11-28T08:30:00",
-    "end_date": "2026-11-28T12:00:00"
+    "image_url": "https://www.centralpark.com/downloads/7686/download/Grand%20Army%20Plaza.jpg?cb=0f4d00f5ecebfb9d006b2ec3fc99e9a1"
   },
   {
     "title": "Origami Holiday Tree at Museum of Natural History",
@@ -383,9 +382,7 @@
       "Rockefeller Center",
       "Winter"
     ],
-    "image_url": "https://www.centralpark.com/downloads/10788/download/rock-center-christmas-tree.jpg?cb=f507205866972b95568296cbad205b3b",
-    "start_date": "2026-12-02T19:00:00",
-    "end_date": "2026-12-02T22:00:00"
+    "image_url": "https://www.centralpark.com/downloads/10788/download/rock-center-christmas-tree.jpg?cb=f507205866972b95568296cbad205b3b"
   },
   {
     "title": "Sea Lion Feedings at Central Park Zoo",
@@ -459,24 +456,23 @@
     "image_url": "https://www.centralpark.com/downloads/3441/download/central-park-scavenger-hunt.jpe?cb=7066e140bd94dce4d2f0dc3e50e72849"
   },
   {
-    "title": "Yoga Classes",
-    "url": "https://www.centralpark.com/events/yoga-classes/",
+    "title": "Wreath Interpretations Exhibit at the Arsenal Gallery",
+    "url": "https://www.centralpark.com/events/wreath-interpretations-exhibit-at-the-arsenal-gallery/",
     "source": "centralpark.com",
-    "description": "Join us for a recharging yoga session on the grass! Breathe in the fresh air with each inhale. Classes are available from April to November.",
-    "location": "Sheep Meadow",
+    "description": "NYC Parks' 44th annual Wreath Interpretations exhibit fills the Arsenal Gallery with 31 handmade wreaths, December 4, 2026 to January 7, 2027. Free, weekdays 9:00 AM to 5:00 PM.",
+    "location": "The Arsenal",
     "coordinates": {
-      "lat": 40.7719207940189,
-      "lng": -73.9752120943934
+      "lat": 40.7676372842956,
+      "lng": -73.9712767256755
     },
     "tags": [
-      "Featured Events",
-      "Fitness",
-      "Fitness Classes",
-      "Runs Every Day",
-      "The Yoga Trail in Central Park",
-      "Yoga",
-      "Yoga Classes"
+      "Arsenal",
+      "Free Events",
+      "Holidays",
+      "Winter"
     ],
-    "image_url": "https://www.centralpark.com/downloads/8886/download/yoga-sunset-pose.jpg?cb=4f2775ee35664485d10c0c4b83408a00"
+    "image_url": "https://www.centralpark.com/downloads/11050/download/wreath-interpretations-exhibit-arsenal-gallery.jpeg?cb=074a1dcd6a9da76d9da7b9070fea5c26",
+    "start_date": "2026-12-08T09:00:00",
+    "end_date": "2026-12-08T17:00:00"
   }
 ]

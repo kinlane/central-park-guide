@@ -27,38 +27,18 @@ Sources fall into three groups:
 For the most common case — pulling the latest NYC events:
 
 ```bash
-# 1. Fetch all Central Park events from the API (paginated)
-OFFSET=0
-> /tmp/cp_events_pages.json
-while true; do
-  RESP=$(curl -s "https://data.cityofnewyork.us/resource/tvpp-9vvx.json?\$where=event_location%20like%20%27Central%20Park%25%27&\$limit=1000&\$offset=$OFFSET")
-  COUNT=$(echo "$RESP" | python3 -c "import json,sys; print(len(json.load(sys.stdin)))")
-  echo "$RESP" >> /tmp/cp_events_pages.json
-  [ "$COUNT" -lt 1000 ] && break
-  OFFSET=$((OFFSET + 1000))
-done
+# 1. Fetch all Central Park events from NYC Open Data into the merge input.
+#    Use the script, NOT an inline curl loop. A Socrata error is a JSON OBJECT
+#    ({"message":"Service unavailable",...}), so `len(json.load(...))` on it
+#    returns 3 and an error page is indistinguishable from a short final page.
+#    That happened on 2026-12-05 and only an implausible row count caught it;
+#    the merge would have purged against a feed with no usable rows.
+#    The script requires a list, retries with backoff, aborts rather than
+#    writing a partial feed, and refuses to overwrite the feed if the total
+#    falls below a plausibility floor.
+python3 .claude/skills/scripts/fetch_permits.py
 
-# 2. Combine pages into one JSON array.
-#    Each curl response is a JSON array but can span multiple lines, so parse
-#    streaming with raw_decode rather than line-by-line.
-python3 -c "
-import json
-text = open('/tmp/cp_events_pages.json').read()
-decoder = json.JSONDecoder()
-combined, i = [], 0
-while i < len(text):
-    while i < len(text) and text[i] in ' \t\r\n':
-        i += 1
-    if i >= len(text):
-        break
-    obj, i = decoder.raw_decode(text, i)
-    combined.extend(obj)
-with open('/tmp/central_park_events_latest.json', 'w') as f:
-    json.dump(combined, f)
-print(f'Total: {len(combined)}')
-"
-
-# 3. Refresh NYRR enrichment cache (course maps, race meta).
+# 2. Refresh NYRR enrichment cache (course maps, race meta).
 #    Discovers candidate races from /tmp/central_park_events_latest.json and
 #    fetches each detail page (live → Wayback fallback). Persists to
 #    _data/nyrr-races.json which is checked into git.
@@ -67,7 +47,7 @@ print(f'Total: {len(combined)}')
 #    on. Re-run later when traffic clears.
 python3 .claude/skills/scripts/fetch_nyrr_races.py
 
-# 4. Refresh additional event caches (NYC Parks, SummerStage, Naumburg).
+# 3. Refresh additional event caches (NYC Parks, SummerStage, Naumburg).
 #    Each writes a JSON cache under _data/. All three are idempotent and the
 #    merge tolerates a missing cache (it logs and continues).
 #    Note: NYC Parks is fronted by CloudFront WAF; if it returns a 202
@@ -76,14 +56,14 @@ python3 .claude/skills/scripts/fetch_nycparks_events.py
 python3 .claude/skills/scripts/fetch_summerstage_events.py
 python3 .claude/skills/scripts/fetch_naumburg_concerts.py
 
-# 4b. Refresh the Conservancy + centralpark.com caches.
+# 3b. Refresh the Conservancy + centralpark.com caches.
 python3 .claude/skills/scripts/fetch_conservancy_events.py
 python3 .claude/skills/scripts/fetch_centralpark_com_events.py
 
-# 5. Run the merge — picks up all caches plus the curated YAML files.
+# 4. Run the merge — picks up all caches plus the curated YAML files.
 python3 .claude/skills/scripts/merge_nyc_events.py
 
-# 6. Build to verify
+# 5. Build to verify
 bundle exec jekyll build
 ```
 

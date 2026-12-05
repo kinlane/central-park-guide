@@ -1,8 +1,8 @@
 ---
 title: "Celebration"
 date: 2026-12-20
-time: "13:00"
-end_time: "15:00"
+time: "10:00"
+end_time: "12:00"
 location: "Ladies' Pavilion"
 place: "Ladies' Pavilion"
 place_category: "event_venues"
@@ -25,7 +25,7 @@ Celebration takes place at Ladies' Pavilion in Central Park on Sunday, December 
 
 - **Event:** Celebration
 - **Date:** Sunday, December 20, 2026
-- **Time:** 1:00 PM - 3:00 PM
+- **Time:** 10:00 AM - 12:00 PM
 - **Location:** Ladies' Pavilion, Central Park
 - **Place:** Ladies' Pavilion
 - **Type:** Special Event
