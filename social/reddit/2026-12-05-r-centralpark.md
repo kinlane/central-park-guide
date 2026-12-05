@@ -7,20 +7,18 @@ link_included: false
 phase: 1 complete (ended with the Nov 8 draft); this is week 8
 week: 8
 note: >
-  Covers Dec 6-12 rather than Dec 5-11, because today's items (the Ted Corbitt
-  15K, the grandstands coming down) are over by the time anyone reads it. The
-  2026-12-04 email covers Dec 5-11; this is deliberately the forward week.
+  REWRITTEN 2026-12-05 on request: no permit-feed mechanics. The earlier
+  version led with the ~31-day publishing horizon, permit id numbers and how
+  to read the dataset. That is interesting to us and not to a reader who wants
+  to know what is open. This version just says what is going on.
 
-  The Bethesda end date is the lead because it is the thing people in this sub
-  actually ask about, and it is the first time the permit record has carried an
-  answer. The two-permit caveat is stated in the post, not buried: only one of
-  the two expires Dec 31 and the other has no published end, so the post does
-  NOT say the terrace reopens.
+  Closures are stated in plain language with the uncertainty kept, because the
+  uncertainty is real: Bethesda is scheduled through Dec 31 but a second
+  overlapping closure there has no end date, so the post does not promise a
+  reopening. No ids, no feed talk.
 
-  Posting record per the status lines in this folder: 2026-10-16 and 2026-10-25
-  posted; Oct 31, Nov 8, Nov 15 and Nov 21 never posted; Nov 27 says READY TO
-  POST and its state is unknown to me. Reddit cannot be read from this
-  environment, so these lines are our own record and not Reddit's.
+  Covers Dec 6-12 rather than the email's Dec 5-11, since today's items are
+  over by the time anyone reads it.
 # Metrics — fill in from Reddit; this environment cannot read reddit.com.
 metrics:
   checked_on:
@@ -33,93 +31,85 @@ metrics:
 
 # TITLE
 
-What's on in the park this week (Dec 6–12) — Bethesda's closure permit finally has an end date, the World's Largest Menorah is up at Grand Army Plaza, and nothing touches the loop all week
+What's on in the park this week (Dec 6–12) — free winter waterfowl walk Sunday, the Menorah and the crèche come down Saturday, and nothing touches the loop all week
 
 # BODY
 
-Weekly rundown from the NYC permit feed plus the Conservancy and Parks
-calendars.
+Weekly roundup of what's actually happening in the park, pulled together from
+the city, the Conservancy and the Parks Department.
 
-**Bethesda Terrace: there is finally an end date in the permit record**
+**Sun 6, 1–2:30pm — free winter waterfowl walk, meeting at W 85th and CPW**
 
-If you have been wondering when the Bethesda Terrace and Fountain closure ends —
-it has been closed every day since well before Thanksgiving — the daily permit
-on it (id 895600) now runs out on **December 31**.
+Urban Park Rangers, free, no registration. Winter is the only time of year the
+park fills up with birds you can't see here otherwise — buffleheads,
+mergansers, hooded mergansers, shovelers, all over the Reservoir and the Meer.
+The Rangers know which water they're actually sitting on this week, which is the
+entire value of going with them rather than alone.
 
-The reason nobody could say so until now is worth knowing if you ever pull this
-data yourself. **The permit feed only publishes a recurring permit's individual
-days about 31 days ahead of whenever you ask it.** Anything longer than that
-just stops at the edge, with nothing marking the cut. So for weeks every long
-closure read as "ends in about a month," and the date crept forward every time
-you looked. Now that the horizon has moved past the actual expiry, the real date
-is visible: the last day it lists is Dec 31, and it does **not** list Jan 1
-through Jan 4, which it would if it were simply truncated.
+Also Sunday: **Furever Tree Get Together**, 9:30am–noon on the **Literary
+Walk** — new on the calendar. 57°F and partly sunny, with rain holding off
+until after dark.
 
-**The honest catch:** Bethesda carries **two** permits, at the same spot, under
-different titles. 895600 ends Dec 31. The other one — "Central Park Closure",
-id 987031 — is still pinned at the horizon with no published end. So one of the
-two expires with the year. **That is not the same as the terrace reopening on
-January 1**, and I'm not going to tell you it is.
+**Both holiday displays are at Grand Army Plaza, and Saturday is the last day**
 
-East Meadow's weekend closures do have a clean end: **December 27.**
+* **The World's Largest Menorah**, at the Sherman Statue, lit nightly through
+  **Sat Dec 12**.
+* **The Catholic League crèche**, on the Grand Army Plaza sidewalks, same last
+  day.
 
-Still no published end for the Swedish Cottage lawn, the E 96th St playground
-lawn, or the Harlem Meer picnic area. And **four new lawn closures start
-January 1** — West Dalehead, East Meadow Lawn, Dene Lawn, and the lawn outside
-100th St.
+Two displays on one corner at Fifth and 59th. Worth the detour this week; gone
+after Saturday.
 
-**Both holiday installations are at Grand Army Plaza, and both end Dec 12**
+**Mon 7 – Fri 11, 9am–5pm — Wreath Interpretations at the Arsenal, free**
 
-* **The World's Largest Menorah** at the Sherman Statue, up through **Friday Dec
-  12** (the permit ends 6pm that day). Lit nightly for Hanukkah.
-* **The Catholic League crèche** on the Grand Army Plaza west sidewalks, same
-  end date.
+The **44th** year of this one. The Arsenal Gallery is the Parks Department's own
+building, inside the park at Fifth and 64th, and the show is forty-odd artists
+handed "a wreath" and asked what else it could be. Free, indoors, open all week,
+and much stranger than it sounds.
 
-Two displays on one corner. If you're near Fifth and 59th this week, it's worth
-the detour, and after Saturday they're gone.
+Which is lucky, because **Monday is 66°F with rain all day** and a 12–17mph
+wind. Warm and miserable.
+
+**Tuesday and Wednesday are the week's good days** — 47°F and sunny with
+basically no wind, then 51°F and sunny. Thursday and Friday turn grey with a
+chance of light rain.
+
+Two small free things at the Bandshell: a **Vocal Performance** Monday 11am–noon,
+and **Take a Breath, NYC** Tuesday 12:30–1:30pm.
 
 **Nothing touches the loop all week**
 
-No race, no walk, no closure on East, West or Center Drive at any point Dec 6
-through 12. Today's Ted Corbitt 15K was the last one for a while.
+No race, no walk, no road closure on East, West or Center Drive between Dec 6
+and Dec 12. This morning's Ted Corbitt 15K was the last one for a while, so the
+drives are yours.
 
-**Sun 6, 1–2:30pm — free Winter Waterfowl walk with the Urban Park Rangers**
+**Sat 12 is the busy day**
 
-Meeting at **W 85th and Central Park West.** Free, no registration. Winter is
-the only season the park fills with birds you can't see here otherwise —
-buffleheads, mergansers, shovelers on the Reservoir and the Meer — and the
-Rangers know where they actually are, which is the whole point.
-
-Also Sunday: **Furever Tree Get Together**, 9:30am–noon on the **Literary
-Walk**, new to the calendar. 57°F and partly sunny, with rain arriving after
-dark.
-
-**Mon 7 – Fri 11 — the Wreath Interpretations gallery is open all week, 9–5**
-
-**The 44th annual**, at the **Arsenal Gallery** — the Parks Department's own
-building inside the park at Fifth and 64th. Forty-four years of artists being
-handed "a wreath" and asked what else it could be. Free, indoors, and
-considerably odder than it sounds.
-
-Which is convenient, because **Monday is 66°F with rain all day** and a
-12–17mph wind. Monday also has a **Vocal Performance at the Bandshell, 11am–
-noon**, and Tuesday has **Take a Breath, NYC** at the Bandshell, 12:30–1:30pm.
-
-**Tue 8 and Wed 9 are the clear days** — 47°F and sunny with no wind, then 51°F
-and sunny. Thursday and Friday go grey with a chance of light rain.
-
-**Sat 12 — the busiest day of the week**
-
+* **Woodland Walk: The Ramble**, 10am from Belvedere Castle. The Conservancy's
+  Ramble walk — December is honestly the best time to do it, because with the
+  leaves down you can finally see how the thing is built.
+* **Winter Warrior Challenge**, 11am–1pm, Heckscher Playground lawns.
 * **Santa's Knights and Gladiators NYC**, noon–4pm on the **Lawn Behind the
-  Met.** Returning from November, and still about as self-explanatory as the
-  name suggests.
-* **Winter Warrior Challenge**, 11am–1pm, **Heckscher Playground lawns.**
-* **Woodland Walk: The Ramble**, 10am from Belvedere Castle — the Conservancy's
-  Ramble walk, which in December is the best time to actually see the structure
-  of the place.
-* **Iconic Views tour** 2pm. **Birding Bob at the Boathouse** 7:30am.
+  Met.** Back again after November, and still exactly as advertised.
+* **Iconic Views tour**, 2pm from Doris C. Freedman Plaza.
 * Last day for the Menorah and the crèche.
 
-**Birding Bob this week:** Boathouse Sun 7:30, Strawberry Fields Mon 8:30,
-Boathouse Thu 8:30, **Conservatory Garden Fri 8:30** (his best stop), Boathouse
-Sat 7:30.
+**What's closed**
+
+* **Bethesda Terrace and Fountain** — closed every day, and scheduled to stay
+  closed **through December 31.** I'd hold off assuming it's back on January 1
+  though: there's a second, overlapping closure on the same spot with no end
+  date attached to it.
+* **The Swedish Cottage lawn, the E 96th St playground lawn and the Harlem Meer
+  picnic area** — closed all week, no end date given for any of them.
+* **East Meadow** — closed weekends, and that one does have a finish line:
+  **December 27.**
+* **Starting January 1**, four more lawns close: West Dalehead, the East Meadow
+  lawn, the Dene lawn, and the lawn outside 100th Street.
+
+If anyone's walked past a posted notice at Bethesda or one of those lawns, I'd
+genuinely like to know what the sign says — that's the one thing I can't get at.
+
+**Birding Bob**, for anyone who follows his walks: Boathouse Sun 7:30am,
+Strawberry Fields Mon 8:30, Boathouse Thu 8:30, **Conservatory Garden Fri
+8:30** (his best stop), Boathouse Sat 7:30.
