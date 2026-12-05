@@ -2,7 +2,7 @@
 sub: r/CentralPark
 drafted: 2026-11-27
 covers: 2026-11-28 to 2026-12-04
-status: READY TO POST
+status: WINDOW SPENT (covered Nov 28 - Dec 4) — if it was not posted, do not post it now
 link_included: false
 phase: 1 complete (ended with the Nov 8 draft); this is week 7
 week: 7
