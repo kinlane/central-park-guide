@@ -19,6 +19,7 @@ import json
 import yaml
 import os
 import re
+import sys
 from datetime import datetime, timedelta, time as dtime
 from collections import defaultdict
 from html import unescape
@@ -2191,9 +2192,138 @@ for key, files in existing_by_key.items():
             with open(info['path'], 'w') as f:
                 f.write(content)
 
+
+# ── Orphan sweep: drop events whose source record has disappeared ──────
+#
+# When a cache-backed source stops listing an event, the file it created was
+# never removed. The unmatched path above only cleans titles, so anything that
+# vanished upstream persisted here forever. Found 2026-12-05: nycgovparks had
+# listed "Birding: Winter Waterfowl" at two URLs differing by a trailing digit,
+# then dropped the un-suffixed one, and its event file sat on the live site as
+# a phantom duplicate.
+#
+# This deletes files, so it is deliberately hard to make it misfire:
+#
+#  - Only CACHE-BACKED sources are swept, and only when that cache parsed and
+#    is non-empty. A missing, unreadable or empty cache skips its source
+#    entirely rather than reading as "everything was removed upstream".
+#    publictheater.org and nycbirdalliance.org are excluded outright: both are
+#    unconfigured most of the year, so an empty season is normal for them.
+#  - Permit-sourced files (no `source:` field) are never touched. The permit
+#    feed truncates recurring permits at a ~31-day horizon, so "absent from the
+#    feed" there does not mean "cancelled".
+#  - Only FUTURE files are considered. Past ones are already purged, and
+#    restricting to the future keeps the blast radius to what readers can see.
+#  - A per-source cap. Genuine upstream removals are a trickle; a cache that
+#    silently shrank looks like a flood. Above the cap the source is REFUSED
+#    and reported, deleting nothing, because that is a cache bug and not news.
+#
+# Pass --no-sweep to skip it.
+SWEEP_ENABLED = '--no-sweep' not in sys.argv
+
+
+def _cpcom_prefixes():
+    """centralpark.com ids are cpcom-{slug(title)}-{day_key}, and the cache
+    carries no id at all. Match on the title-slug prefix: a single date going
+    away from a recurring series should NOT delete it, but the whole event
+    disappearing from the feed should."""
+    out = set()
+    if not os.path.exists(CENTRALPARK_COM_CACHE_PATH):
+        return out
+    try:
+        with open(CENTRALPARK_COM_CACHE_PATH) as fh:
+            data = json.load(fh)
+    except Exception:
+        return out
+    recs = data.get('events', data) if isinstance(data, dict) else data
+    for r in (recs or []):
+        t = (r or {}).get('title')
+        if t:
+            out.add('cpcom-' + slugify(t))
+    return out
+
+
+def _cache_ids(path, prefix=''):
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path) as fh:
+            data = json.load(fh)
+    except Exception:
+        return None
+    recs = data.get('events', data) if isinstance(data, dict) else data
+    if isinstance(recs, dict):
+        recs = list(recs.values())
+    if not recs:
+        return None
+    ids = {f"{prefix}{r['id']}" for r in recs if isinstance(r, dict) and r.get('id') is not None}
+    return ids or None
+
+
+# source value on disk -> (exact id set, prefix set); either may be None
+SWEEPABLE = {
+    'nycgovparks.org':        (_cache_ids(NYCPARKS_CACHE_PATH), None),
+    'centralparknyc.org':     (_cache_ids(CONSERVANCY_CACHE_PATH, 'cpc-'), None),
+    'cityparksfoundation.org': (_cache_ids(SUMMERSTAGE_CACHE_PATH), None),
+    'naumburgconcerts.org':   (_cache_ids(NAUMBURG_CACHE_PATH), None),
+    'centralpark.com':        (None, _cpcom_prefixes()),
+}
+
+sweep_deleted = 0
+sweep_refused = []
+if SWEEP_ENABLED:
+    by_source = defaultdict(list)
+    for fname in sorted(os.listdir(EVENTS_DIR)):
+        if not fname.endswith('.md'):
+            continue
+        path = os.path.join(EVENTS_DIR, fname)
+        content = open(path).read()
+        m_src = re.search(r'^source:\s*"(.*?)"', content, re.M)
+        if not m_src or m_src.group(1) not in SWEEPABLE:
+            continue
+        m_date = re.search(r'^date:\s*(\S+)', content, re.M)
+        if not m_date or m_date.group(1) < TODAY:
+            continue
+        m_eid = re.search(r'^event_id:\s*"(.*?)"', content, re.M)
+        if not m_eid:
+            continue
+        by_source[m_src.group(1)].append((fname, path, m_eid.group(1)))
+
+    for src, files in sorted(by_source.items()):
+        exact, prefixes = SWEEPABLE[src]
+        if exact is None and not prefixes:
+            print(f"  sweep: SKIPPING {src} — cache missing, unreadable or empty")
+            continue
+        gone = []
+        for fname, path, eid in files:
+            if exact is not None:
+                if eid not in exact:
+                    gone.append((fname, path, eid))
+            else:
+                if not any(eid.startswith(p) for p in prefixes):
+                    gone.append((fname, path, eid))
+        if not gone:
+            continue
+        cap = max(3, int(len(files) * 0.30))
+        if len(gone) > cap:
+            sweep_refused.append((src, len(gone), len(files), cap))
+            print(f"  sweep: REFUSED {src} — {len(gone)} of {len(files)} future files "
+                  f"look orphaned, over the cap of {cap}. That is a cache problem, "
+                  f"not {len(gone)} cancellations. Deleting nothing for this source.")
+            continue
+        for fname, path, eid in gone:
+            os.remove(path)
+            sweep_deleted += 1
+            print(f"  sweep: removed {fname} — {src} no longer lists {eid[:60]}")
+
 print(f"\nMerge results:")
 print(f"  Created (new events): {created}")
 print(f"  Updated (existing events refreshed): {updated}")
+if not SWEEP_ENABLED:
+    print(f"  Orphan sweep: SKIPPED (--no-sweep)")
+elif sweep_deleted or sweep_refused:
+    print(f"  Orphan sweep: {sweep_deleted} deleted"
+          + (f", {len(sweep_refused)} source(s) REFUSED over cap" if sweep_refused else ""))
 print(f"  Total API events processed: {len(latest)}")
 print(f"  Files not in API: {title_only_cleaned} titles cleaned, {description_backfilled} descriptions backfilled, {left_alone_count} files visited")
 print(f"  Skipped (location unmatched): {skipped_unmatched}")

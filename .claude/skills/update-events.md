@@ -61,6 +61,13 @@ python3 .claude/skills/scripts/fetch_conservancy_events.py
 python3 .claude/skills/scripts/fetch_centralpark_com_events.py
 
 # 4. Run the merge — picks up all caches plus the curated YAML files.
+#    This also runs the ORPHAN SWEEP, which deletes event files whose source
+#    record has disappeared from a cache-backed source. It is guarded: only
+#    cache-backed sources with a non-empty cache, only future-dated files,
+#    never permit-sourced files (the permit feed truncates at ~31 days, so
+#    "absent" there does not mean "cancelled"), and a per-source cap above
+#    which it refuses and reports rather than deleting. Pass --no-sweep to
+#    skip it.
 python3 .claude/skills/scripts/merge_nyc_events.py
 
 # 5. Build to verify
