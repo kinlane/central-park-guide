@@ -107,28 +107,6 @@
     "image_url": "https://www.centralpark.com/downloads/8394/download/Snow%20Leopards.jpg?cb=f52afeb0b3e5b5d9f19123735a4da10c"
   },
   {
-    "title": "Chanukah on Ice",
-    "url": "https://www.centralpark.com/events/chanukah-on-ice/",
-    "source": "centralpark.com",
-    "description": "Skate at Wollman Rink on the fifth night of Chanukah, Tuesday, December 8, 2026, with live Jewish music, a dreidel mascot, unlimited hot drinks and an ice menorah lighting. Tickets are sold online only.",
-    "location": "Wollman Rink",
-    "coordinates": {
-      "lat": 40.7678877312757,
-      "lng": -73.974401746967
-    },
-    "tags": [
-      "Chanukah",
-      "Hanukkah",
-      "Holidays",
-      "Ice Skating",
-      "Winter",
-      "Wollman Rink"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/10929/download/skaters-ice-menorah-chanukah-on-ice-wollman-rink-central-park.jpg?cb=c6b6e61442969cf71eaebcf4f441870d",
-    "start_date": "2026-12-08T17:30:00",
-    "end_date": "2026-12-08T21:00:00"
-  },
-  {
     "title": "Children's Programs at Central Park Zoo",
     "url": "https://www.centralpark.com/events/childrens-programs-at-central-park-zoo/",
     "source": "centralpark.com",
@@ -249,6 +227,47 @@
     "image_url": "https://www.centralpark.com/downloads/5659/download/central-park-boathouse-from-terrace.jpe?cb=b6772711fda809944c9a32c1243a1ffe"
   },
   {
+    "title": "Holiday Express: Toys and Trains from the Jerni Collection",
+    "url": "https://www.centralpark.com/events/holiday-express-toys-and-trains-from-the-jerni-collection/",
+    "source": "centralpark.com",
+    "description": "Vintage toy trains, stations, and miniatures from the Jerni Collection are on view at The New York Historical, across from Central Park at 77th Street, from November 13, 2026, to March 14, 2027.",
+    "location": "New York Historical Society",
+    "coordinates": {
+      "lat": 40.7792476,
+      "lng": -73.9742792
+    },
+    "tags": [
+      "Holidays",
+      "Museums",
+      "New York Historical Society",
+      "Winter Activities",
+      "Winter Attractions"
+    ],
+    "image_url": "https://d2az0yupc2akbm.cloudfront.net/vanguardistas.publicview/4.265.post124.dev315903263707/static/images/blank.png"
+  },
+  {
+    "title": "Holiday Lights: Park & City Carriage Ride",
+    "url": "https://www.centralpark.com/events/holiday-lights-park-and-city-horse-carriage-ride/",
+    "source": "centralpark.com",
+    "description": "See Central Park and the 5th Avenue holiday lights and windows from your own private horse-drawn carriage, with a photo stop at the Rockefeller Center Christmas Tree.",
+    "location": "Meeting Point: Horse & Carriage",
+    "coordinates": {
+      "lat": 40.766993823624,
+      "lng": -73.9790416145416
+    },
+    "tags": [
+      "5th Avenue",
+      "Christmas",
+      "Christmas Tree",
+      "Holiday Lights",
+      "Holidays",
+      "Horse & Carriage Rides",
+      "Rockefeller Center",
+      "Sightseeing Tours"
+    ],
+    "image_url": "https://www.centralpark.com/downloads/10787/download/holiday-horse-carriage-rockefeller-center.jpg?cb=d998df8ed457988c6d5903380ed7efd4"
+  },
+  {
     "title": "Ice Skating at Gottesman Rink",
     "url": "https://www.centralpark.com/events/ice-skating-at-gottesman-rink-the-davis-center/",
     "source": "centralpark.com",
@@ -304,26 +323,6 @@
       "Wollman Rink"
     ],
     "image_url": "https://www.centralpark.com/downloads/10909/download/ice-skating-wollman-fall.jpg?cb=d11cae5c706e4c1059d310759915b3a5"
-  },
-  {
-    "title": "Lighting of the World's Largest Menorah",
-    "url": "https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/",
-    "source": "centralpark.com",
-    "description": "The World's Largest Menorah is lit each night of Hanukkah, December 4 to 11, 2026, at Grand Army Plaza on Fifth Avenue and 59th Street. Free and open to the public.",
-    "location": "Grand Army Plaza",
-    "coordinates": {
-      "lat": 40.7641021981497,
-      "lng": -73.9736371190645
-    },
-    "tags": [
-      "Chanukah",
-      "Free Events",
-      "Grand Army Plaza",
-      "Hanukkah",
-      "Holidays",
-      "Winter"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/7686/download/Grand%20Army%20Plaza.jpg?cb=0f4d00f5ecebfb9d006b2ec3fc99e9a1"
   },
   {
     "title": "Origami Holiday Tree at Museum of Natural History",
@@ -454,25 +453,5 @@
       "Winter Activities"
     ],
     "image_url": "https://www.centralpark.com/downloads/3441/download/central-park-scavenger-hunt.jpe?cb=7066e140bd94dce4d2f0dc3e50e72849"
-  },
-  {
-    "title": "Wreath Interpretations Exhibit at the Arsenal Gallery",
-    "url": "https://www.centralpark.com/events/wreath-interpretations-exhibit-at-the-arsenal-gallery/",
-    "source": "centralpark.com",
-    "description": "NYC Parks' 44th annual Wreath Interpretations exhibit fills the Arsenal Gallery with 31 handmade wreaths, December 4, 2026 to January 7, 2027. Free, weekdays 9:00 AM to 5:00 PM.",
-    "location": "The Arsenal",
-    "coordinates": {
-      "lat": 40.7676372842956,
-      "lng": -73.9712767256755
-    },
-    "tags": [
-      "Arsenal",
-      "Free Events",
-      "Holidays",
-      "Winter"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/11050/download/wreath-interpretations-exhibit-arsenal-gallery.jpeg?cb=074a1dcd6a9da76d9da7b9070fea5c26",
-    "start_date": "2026-12-08T09:00:00",
-    "end_date": "2026-12-08T17:00:00"
   }
 ]

@@ -1,8 +1,8 @@
 ---
 title: "Celebration"
 date: 2027-05-24
-time: "18:00"
-end_time: "19:00"
+time: "16:00"
+end_time: "17:00"
 location: "Cop Cot"
 place: "Cop Cot"
 place_category: "event_venues"
@@ -25,7 +25,7 @@ Celebration takes place at Cop Cot in Central Park on Monday, May 24, 2027.
 
 - **Event:** Celebration
 - **Date:** Monday, May 24, 2027
-- **Time:** 6:00 PM - 7:00 PM
+- **Time:** 4:00 PM - 5:00 PM
 - **Location:** Cop Cot, Central Park
 - **Place:** Cop Cot
 - **Type:** Special Event

@@ -20,7 +20,29 @@
         "summerstage"
       ],
       "place_hint": "Rumsey Playfield",
-      "fetched_at": "2026-12-05T14:12:32Z"
+      "fetched_at": "2026-12-19T01:15:46Z"
+    },
+    {
+      "id": "summerstage-22427",
+      "title": "Madness / Mighty Mighty Bosstones",
+      "start_date": "2027-05-22 19:00:00",
+      "end_date": "2027-05-22 22:00:00",
+      "url": "https://cityparksfoundation.org/events/madness/",
+      "description": "SummerStage Member  Presale: Thursday, December 10 @ 10am \n Capital One Cardholder Presale: Thursday, December 10 @ 10am \n General Onsale: Friday, December 11 @ 10am \n  British band Madness is known for their ska-influenced sound, exemplified on iconic records like    Absolutely    and    Mad Not Mad    from their more than 40years together as a group. They\u2019ve been awarded Ivor Novello, Brit, and Q awards and continue to be recognized as what    The Guardian    called \u201ca British pop institution.\u201d Songs like the aforementioned \u201cOur House,\u201d \u201cHouse of Fun,\u201d and the legendary \u201cOne Step Beyond\u201d are foundational hits for a generation of music fans. They\u2019ll be joined at SummerStage by the celebrated Boston ska-punk group Mighty Mighty Bosstones, known for their unstoppable energy and hits like \u201cThe Impression That I Get\u201d and \u201cWhere\u2019d You Go?\u201d",
+      "image": "https://cityparksfoundation.org/wp-content/uploads/2026/12/Static_Social-FacebookPR_1200x630_Madness_2027_Regional_SummerStageinCentralPark_0522.webp",
+      "cost": "",
+      "venue": "Manhattan",
+      "venue_park": "Central Park",
+      "venue_address": "E. 71st Street, New York, NY",
+      "venue_source": "detail",
+      "tags": [
+        "ticketed"
+      ],
+      "categories": [
+        "summerstage"
+      ],
+      "place_hint": "Rumsey Playfield",
+      "fetched_at": "2026-12-19T01:15:46Z"
     },
     {
       "id": "summerstage-18362",
@@ -42,8 +64,8 @@
         "summerstage"
       ],
       "place_hint": "Rumsey Playfield",
-      "fetched_at": "2026-12-05T14:12:33Z"
+      "fetched_at": "2026-12-19T01:15:48Z"
     }
   ],
-  "fetched_at": "2026-12-05T14:12:33Z"
+  "fetched_at": "2026-12-19T01:15:48Z"
 }

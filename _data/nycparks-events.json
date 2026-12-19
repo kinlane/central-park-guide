@@ -1,126 +1,6 @@
 {
   "events": [
     {
-      "id": "nycparks-parks-central-park-events-2026-12-06-birding-winter-waterfowl1",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/06/birding-winter-waterfowl1",
-      "title": "Birding: Winter Waterfowl",
-      "start_date": "2026-12-06T13:00:00-05:00",
-      "end_date": "2026-12-06T14:30:00-05:00",
-      "location": "Entrance - 85th Street and Central Park West",
-      "category": "Birding, Nature, Urban Park Rangers, Hiking",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-07-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/07/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-07T09:00:00-05:00",
-      "end_date": "2026-12-07T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-08-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/08/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-08T09:00:00-05:00",
-      "end_date": "2026-12-08T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-09-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/09/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-09T09:00:00-05:00",
-      "end_date": "2026-12-09T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-10-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/10/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-10T09:00:00-05:00",
-      "end_date": "2026-12-10T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-11-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/11/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-11T09:00:00-05:00",
-      "end_date": "2026-12-11T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-13-winter-tree-id-the-pinetum",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/13/winter-tree-id-the-pinetum",
-      "title": "Winter Tree ID: The Pinetum",
-      "start_date": "2026-12-13T13:00:00-05:00",
-      "end_date": "2026-12-13T14:30:00-05:00",
-      "location": "Entrance - 85th Street and Central Park West",
-      "category": "Nature, Urban Park Rangers",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-14-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/14/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-14T09:00:00-05:00",
-      "end_date": "2026-12-14T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-15-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/15/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-15T09:00:00-05:00",
-      "end_date": "2026-12-15T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-16-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/16/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-16T09:00:00-05:00",
-      "end_date": "2026-12-16T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-17-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/17/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-17T09:00:00-05:00",
-      "end_date": "2026-12-17T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-18-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/18/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-18T09:00:00-05:00",
-      "end_date": "2026-12-18T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
       "id": "nycparks-parks-central-park-events-2026-12-21-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/21/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
@@ -329,7 +209,47 @@
       "location": "West 90th Street and Central Park West",
       "category": "Birding, Nature, Urban Park Rangers, Hiking",
       "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-13-historic-new-york-presidents-in-parks",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/13/historic-new-york-presidents-in-parks",
+      "title": "Historic New York: Presidents In Parks",
+      "start_date": "2027-02-13T13:00:00-05:00",
+      "end_date": "2027-02-13T14:30:00-05:00",
+      "location": "Entrance - East 60th Street and Fifth Avenue",
+      "category": "History, Urban Park Rangers",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-14-love-in-nature-hike",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/14/love-in-nature-hike",
+      "title": "Love in Nature Hike",
+      "start_date": "2027-02-14T13:00:00-05:00",
+      "end_date": "2027-02-14T14:00:00-05:00",
+      "location": "Entrance - West 100 Street and Central Park West",
+      "category": "Nature, Urban Park Rangers, Valentine's Day, Hiking",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-20-black-history-month-seneca-village",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/20/black-history-month-seneca-village",
+      "title": "Black History Month: Seneca Village",
+      "start_date": "2027-02-20T13:00:00-05:00",
+      "end_date": "2027-02-20T14:30:00-05:00",
+      "location": "West 81st Street and Central Park West",
+      "category": "History, Urban Park Rangers, Black History Month",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-21-central-park-highlights-hike",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/21/central-park-highlights-hike",
+      "title": "Central Park Highlights Hike",
+      "start_date": "2027-02-21T13:00:00-05:00",
+      "end_date": "2027-02-21T14:30:00-05:00",
+      "location": "West 72nd and Central Park West",
+      "category": "Urban Park Rangers, Hiking",
+      "free": true
     }
   ],
-  "fetched_at": "2026-12-05T14:12:30Z"
+  "fetched_at": "2026-12-19T01:15:44Z"
 }
