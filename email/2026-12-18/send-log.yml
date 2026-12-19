@@ -1,0 +1,58 @@
+- timestamp: '2026-12-19T01:48:20.514556+00:00'
+  to_name: Kin Lane
+  to_email: kinlane@gmail.com
+  format: combined
+  personas:
+  - cyclist
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - runner
+  - sports-fan
+  - theater-fan
+  - walker
+  - wellness-seeker
+  subject: "Central Park, Dec 19\u201325: four cold bright days, then a 69\xB0 Christmas\
+    \ Eve, and the quietest week of the year"
+  week_of: '2026-12-18'
+  status: sent
+- timestamp: '2026-12-19T01:48:27.615560+00:00'
+  to_name: Audrey Watters
+  to_email: mail@audreywatters.com
+  format: combined
+  personas:
+  - cyclist
+  - nature-lover
+  - runner
+  - walker
+  subject: "Central Park, Dec 19\u201325: three empty sunny days, no closures at all,\
+    \ and a 69\xB0 Christmas Eve"
+  week_of: '2026-12-18'
+  status: sent
+- timestamp: '2026-12-19T01:48:35.824469+00:00'
+  to_name: Marcia Naidoo
+  to_email: marcia@oceanicshipping.co.za
+  format: combined
+  personas:
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - sports-fan
+  - theater-fan
+  - walker
+  subject: "Central Park, Dec 19\u201325: winter birding from Belvedere Castle, free\
+    \ wreaths at the Arsenal all week, and a 69\xB0 Christmas Eve"
+  week_of: '2026-12-18'
+  status: sent
+- timestamp: '2026-12-19T01:48:41.649845+00:00'
+  to_name: Dan Barahona
+  to_email: rdbarahona@gmail.com
+  format: combined
+  personas:
+  - park-watcher
+  subject: "Central Park Watcher's Digest, Dec 19\u201325: Bethesda now has three\
+    \ closure permits, and both December end dates held"
+  week_of: '2026-12-18'
+  status: sent
