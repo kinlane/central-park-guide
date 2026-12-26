@@ -107,27 +107,6 @@
     "image_url": "https://www.centralpark.com/downloads/8394/download/Snow%20Leopards.jpg?cb=f52afeb0b3e5b5d9f19123735a4da10c"
   },
   {
-    "title": "Children's Programs at Central Park Zoo",
-    "url": "https://www.centralpark.com/events/childrens-programs-at-central-park-zoo/",
-    "source": "centralpark.com",
-    "description": "Interactive children’s programs offer hands-on animal learning, fun activities, and early wildlife exploration for all ages at the zoo.",
-    "location": "Central Park Zoo",
-    "coordinates": {
-      "lat": 40.7676906686356,
-      "lng": -73.9718115378346
-    },
-    "tags": [
-      "Annual Events",
-      "Central Park Zoo",
-      "Children's Activities",
-      "Fall Activities",
-      "Spring Activities",
-      "Tisch Children's Zoo",
-      "Winter Activities"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/7731/download/Red%20Panda.jpg?cb=5819a3042515f77fa3e82def5c36fcb3"
-  },
-  {
     "title": "Christmas Tree and Nativity Scene at the Met Museum",
     "url": "https://www.centralpark.com/events/christmas-tree-and-neapolitan-baroque-nativity-scene-at-met-museum/",
     "source": "centralpark.com",
@@ -169,11 +148,11 @@
     "title": "Columbus Circle Holiday Market 2026",
     "url": "https://www.centralpark.com/events/columbus-circle-holiday-market/",
     "source": "centralpark.com",
-    "description": "Find unique gifts and delicious treats while immersing yourself in the festive atmosphere at this holiday market.",
+    "description": "Find unique gifts and delicious treats while immersing yourself in the festive atmosphere at this holiday market, through December 31.",
     "location": "Columbus Circle Holiday Market",
     "coordinates": {
-      "lat": 40.7682230145603,
-      "lng": -73.9811677468186
+      "lat": 40.7680793508236,
+      "lng": -73.98133756636
     },
     "tags": [
       "Food & Drink",
@@ -186,7 +165,7 @@
       "Winter Activities",
       "Winter Attractions"
     ],
-    "image_url": "https://www.centralpark.com/downloads/10932/download/columbus-circle-holiday-market-2025.jpg?cb=6d9cdad353bc55fdebf9aa88c3d01a12"
+    "image_url": "https://www.centralpark.com/downloads/10932/download/columbus-circle-holiday-market.jpg?cb=5b4efa3983896d96d94171385a9b7427"
   },
   {
     "title": "Fishing at the Harlem Meer",
@@ -249,7 +228,7 @@
     "title": "Holiday Lights: Park & City Carriage Ride",
     "url": "https://www.centralpark.com/events/holiday-lights-park-and-city-horse-carriage-ride/",
     "source": "centralpark.com",
-    "description": "See Central Park and the 5th Avenue holiday lights and windows from your own private horse-drawn carriage, with a photo stop at the Rockefeller Center Christmas Tree.",
+    "description": "See Central Park and the 5th Avenue holiday lights and windows from your own private horse-drawn carriage, with a photo stop at the Rockefeller Center Christmas Tree, through mid-January.",
     "location": "Meeting Point: Horse & Carriage",
     "coordinates": {
       "lat": 40.766993823624,
@@ -266,6 +245,47 @@
       "Sightseeing Tours"
     ],
     "image_url": "https://www.centralpark.com/downloads/10787/download/holiday-horse-carriage-rockefeller-center.jpg?cb=d998df8ed457988c6d5903380ed7efd4"
+  },
+  {
+    "title": "Holiday Under the Stars",
+    "url": "https://www.centralpark.com/events/holiday-under-the-stars/",
+    "source": "centralpark.com",
+    "description": "See 300,000 lights and 44 illuminated stars at the Shops at Columbus Circle, across from Central Park's southwest corner. Free light shows run every 30 minutes from 5:00 PM to midnight through January 3, 2027.",
+    "location": "Shops at Columbus Circle",
+    "coordinates": {
+      "lat": 40.7685200979025,
+      "lng": -73.9829291079346
+    },
+    "tags": [
+      "Columbus Circle",
+      "Free Events",
+      "Holiday Lights",
+      "Holidays",
+      "Lincoln Center",
+      "Shopping"
+    ],
+    "image_url": "https://d2az0yupc2akbm.cloudfront.net/vanguardistas.publicview/4.265.post124.dev315903263707/static/images/blank.png"
+  },
+  {
+    "title": "Holidays in Lincoln Square",
+    "url": "https://www.centralpark.com/events/holidays-in-lincoln-square/",
+    "source": "centralpark.com",
+    "description": "See free holiday light shows nightly through February 2027 at two small parks just west of Central Park, plus December caroling, a candle lighting, and the WinteRamble puppet procession in Lincoln Square.",
+    "location": "Lincoln Square - Dante Park",
+    "coordinates": {
+      "lat": 40.7718177417842,
+      "lng": -73.9825711250305
+    },
+    "tags": [
+      "Christmas",
+      "Dante Park",
+      "Free Events",
+      "Holiday Lights",
+      "Holidays",
+      "Lincoln Center",
+      "Lincoln Square"
+    ],
+    "image_url": "https://www.centralpark.com/downloads/11052/download/christmas-lights.jpeg?cb=21ae4f79e95eedb4b3e6e911cadb1be5"
   },
   {
     "title": "Ice Skating at Gottesman Rink",
@@ -325,6 +345,20 @@
     "image_url": "https://www.centralpark.com/downloads/10909/download/ice-skating-wollman-fall.jpg?cb=d11cae5c706e4c1059d310759915b3a5"
   },
   {
+    "title": "Mulchfest 2026-27",
+    "url": "https://www.centralpark.com/events/mulchfest/",
+    "source": "centralpark.com",
+    "description": "Drop off your Christmas tree at three Central Park locations from December 26, 2026 to January 10, 2027, or bring it to West 81st Street on Chipping Weekend, January 9 and 10, and take home a free bag of mulch.",
+    "tags": [
+      "Free Events",
+      "Holidays",
+      "Trees"
+    ],
+    "image_url": "https://www.centralpark.com/downloads/10337/download/Bridle-Path-of-Central-Park.jpg?cb=4ea3a94b38e19e6ce42c66e397e5efa9",
+    "start_date": "2026-12-26T00:00:00",
+    "end_date": "2026-12-27T00:00:00"
+  },
+  {
     "title": "Origami Holiday Tree at Museum of Natural History",
     "url": "https://www.centralpark.com/events/american-museum-natural-history-origami-holiday-tree/",
     "source": "centralpark.com",
@@ -368,7 +402,7 @@
     "title": "Rockefeller Center Christmas Tree 2026",
     "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/",
     "source": "centralpark.com",
-    "description": "The 2026 Rockefeller Center Christmas Tree is a 76-foot Norway spruce from West Edmeston, New York. It lights up on December 2 and stays on view through mid-January 2027.",
+    "description": "The 2026 Rockefeller Center Christmas Tree, a 76-foot Norway spruce from West Edmeston, New York, is lit daily from 5:00 AM to 1:00 AM through mid-January 2027.",
     "location": "Rockefeller Center",
     "coordinates": {
       "lat": 40.7586339912243,
@@ -381,7 +415,7 @@
       "Rockefeller Center",
       "Winter"
     ],
-    "image_url": "https://www.centralpark.com/downloads/10788/download/rock-center-christmas-tree.jpg?cb=f507205866972b95568296cbad205b3b"
+    "image_url": "https://www.centralpark.com/downloads/10788/download/rockefeller-center-christmas-tree-night-rockefeller-plaza.jpg?cb=8756892d11f54a12f16f48b3bcbf9b89"
   },
   {
     "title": "Sea Lion Feedings at Central Park Zoo",

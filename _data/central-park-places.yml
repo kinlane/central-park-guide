@@ -37,6 +37,10 @@ gates:
       - West 72nd Street and Central Park West
       - 72nd Street and Central Park West
       - West 72nd Street Entrance
+      # nycgovparks.org writes this one WITHOUT "Street" — its Rangers walks
+      # meet at the corner and the listing spells it exactly like this.
+      - West 72nd and Central Park West
+      - Entrance - West 72nd Street and Central Park West
     location: West 72nd Street & Central Park West
     description: One of the eighteen gates named by the Park's commissioners in 1862, with the names chiseled into the stone in the 1990s. The Central Park West entrance opposite the Dakota, and the meeting point for Conservancy tours that start on the West Side.
 
@@ -75,6 +79,20 @@ gates:
     location: West 100th Street & Central Park West
     description: Western entrance at 100th Street, near the North Meadow.
 
+  # There is no named gate at West 90th Street, but nycgovparks.org meets
+  # Rangers walks at that corner and the listing has to resolve to something.
+  # Recorded as the plain entrance it is rather than guessed at a gate name,
+  # and deliberately NOT mapped onto Claremont Arch, which sits at the same
+  # corner but is an arch — that would file a bird walk under 'arches'.
+  - name: West 90th Street Entrance
+    type: gate
+    alternate_names:
+      - West 90th Street and Central Park West
+      - Entrance - West 90th Street and Central Park West
+      - 90th Street and Central Park West
+    location: West 90th Street & Central Park West
+    description: Western entrance at 90th Street, between Mariners' Gate and Boys' Gate. Unnamed among the park's historic gates; used by NYC Parks as a meeting point for Urban Park Rangers walks.
+
   - name: Strangers' Gate
     type: gate
     alternate_names:
@@ -101,6 +119,10 @@ gates:
     alternate_names:
       - Engineer's Gate
       - Engineers Gate
+      # The street-corner forms nycgovparks.org uses for meeting points.
+      - Entrance - East 90th Street and Fifth Avenue
+      - East 90th Street and Fifth Avenue
+      - 90th Street and Fifth Avenue
     location: Fifth Avenue & 90th Street, east side
     description: Eastern entrance at 90th Street and Fifth Avenue, just south of the Reservoir. The canonical meet-up point for NYCC and other club cyclists rolling out into Central Park.
 
@@ -130,6 +152,11 @@ plazas:
     alternate_names:
       - Doris Freedman Plaza
       - Doris C Freedman Plaza
+      # nycgovparks.org names the southeast entrance by its corner. Same
+      # ground as this plaza, whose own location field reads
+      # "East 60th Street & Fifth Avenue".
+      - Entrance - East 60th Street and Fifth Avenue
+      - East 60th Street and Fifth Avenue
 
   - name: Duke Ellington Circle
     type: plaza/circle
