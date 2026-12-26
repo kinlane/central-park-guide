@@ -1,0 +1,58 @@
+- timestamp: '2026-12-26T13:18:20.121933+00:00'
+  to_name: Kin Lane
+  to_email: kinlane@gmail.com
+  format: combined
+  personas:
+  - cyclist
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - runner
+  - sports-fan
+  - theater-fan
+  - walker
+  - wellness-seeker
+  subject: "Central Park, Dec 26\u2013Jan 1: a four-mile run at midnight under fireworks,\
+    \ and a free hike on New Year's Day"
+  week_of: '2026-12-25'
+  status: sent
+- timestamp: '2026-12-26T13:18:27.460480+00:00'
+  to_name: Audrey Watters
+  to_email: mail@audreywatters.com
+  format: combined
+  personas:
+  - cyclist
+  - nature-lover
+  - runner
+  - walker
+  subject: "Central Park, Dec 26\u2013Jan 1: the Midnight Run is the only thing on\
+    \ the drives all week, and the forecast for it is perfect"
+  week_of: '2026-12-25'
+  status: sent
+- timestamp: '2026-12-26T13:18:34.909737+00:00'
+  to_name: Marcia Naidoo
+  to_email: marcia@oceanicshipping.co.za
+  format: combined
+  personas:
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - sports-fan
+  - theater-fan
+  - walker
+  subject: "Central Park, Dec 26\u2013Jan 1: a free hike about the park's benches,\
+    \ fireworks at midnight, and a New Year's Day walk"
+  week_of: '2026-12-25'
+  status: sent
+- timestamp: '2026-12-26T13:18:42.834477+00:00'
+  to_name: Dan Barahona
+  to_email: rdbarahona@gmail.com
+  format: combined
+  personas:
+  - park-watcher
+  subject: "Central Park Watcher's Digest, Dec 26\u2013Jan 1: we were throwing away\
+    \ a third of the Parks Department's events"
+  week_of: '2026-12-25'
+  status: sent
