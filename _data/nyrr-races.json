@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T14:12:28+00:00",
+  "fetched_at": "2027-01-02T11:20:08+00:00",
   "races": {
     "2023nyrrmanhattan10k": {
       "boroughs": [
@@ -166,6 +166,22 @@
       "source_url": "https://events.nyrr.org/nyrr-grete-s-great-gallop-10k",
       "standby_list": "full",
       "title": "NYRR Grete's Great Gallop 10K \u2013 Members Only",
+      "year": 2026
+    },
+    "2026nyrrmidnightrun": {
+      "candidate_title": "NYRR Midnight Run",
+      "course_text": "Naumburg Bandshell, West 72nd Street, New York, NY, USA",
+      "date": "December 31, 2026 11:59 PM",
+      "description": "3...2.1, Happy New Year!! Kick off the new year with your first race of 2027 at the NYRR Midnight Run!",
+      "distance": "4 Miles",
+      "fetch_source": "wayback",
+      "fetched_at": "2027-01-02T11:20:02+00:00",
+      "location": "Central Park",
+      "parsed": true,
+      "race_photo": "https://web.archive.org/web/20261116061450/https://s3.amazonaws.com/hakuapps/prod/99982137742cfe9a31d596d0c24b14cd1dfb8c48.png",
+      "slug": "nyrrmidnightrun",
+      "source_url": "https://events.nyrr.org/nyrr-midnight-run",
+      "title": "NYRR Midnight Run",
       "year": 2026
     },
     "2026nyrrmindful5k": {
@@ -460,6 +476,21 @@
       "source_url": "https://events.nyrr.org/nyrr-ted-corbitt-15k",
       "title": "NYRR Ted Corbitt 15K",
       "year": 2026
+    },
+    "2027nyrrjoekleinerman10k": {
+      "candidate_title": "2027 NYRR Joe Kleinerman 10K",
+      "course_text": "North Meadow Softball Field 8, East Drive, New York, NY, USA",
+      "date": "January 9, 2027 8:00 AM",
+      "description": "Kick off the 2027 racing season at the NYRR Joe Kleinerman 10K this January!",
+      "fetch_source": "live",
+      "fetched_at": "2027-01-02T11:20:06+00:00",
+      "location": "Central Park",
+      "parsed": true,
+      "race_photo": "https://s3.amazonaws.com/hakuapps/prod/36409d9ffc3951398dbf61e0d83469ddbd9cfcb0.png",
+      "slug": "nyrrjoekleinerman10k",
+      "source_url": "https://events.nyrr.org/nyrr-joe-kleinerman-10k",
+      "title": "NYRR Joe Kleinerman 10K",
+      "year": 2027
     }
   }
 }

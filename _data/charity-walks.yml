@@ -453,6 +453,18 @@ walks:
     organizer: "New York Road Runners"
     source_url: "https://events.nyrr.org/nyrr-midnight-run"
     recurrence: "New Year's Eve, starting at midnight"
+    # Open Data filed this race as permit 893180 — AFTER the event, which is
+    # the latest filing we have seen. It arrived as a single row spanning
+    # 2026-12-30 23:55 to 2027-01-01 04:00, the whole load-in-to-load-out
+    # envelope, and the long-span expansion turned it into three daily rows.
+    # Claim it so the merge drops the permit-generated file and this editorial
+    # entry stands alone. Re-check each year: the permit id changes annually.
+    #
+    # The permit's footprint adds the 102nd Street cross drive to the loop,
+    # and its envelope runs to 04:00 on New Year's Day rather than the 01:30
+    # the race itself needs. Folded into route_impact below.
+    supersedes_permit_ids:
+      - "893180"
     dates:
       "2026": "2026-12-31"
     start_time: "23:59"
@@ -466,7 +478,9 @@ walks:
       a fireworks display over the park to send the field off. A costume party
       and pre-race dance run in the hours before. The park's south end and the
       drives carry crowds from late evening through roughly 1:30 AM on New
-      Year's Day.
+      Year's Day. The city permit is wider than the race: it covers the 102nd
+      Street cross drive as well as the loop, and holds ground from late on
+      December 30 until 4 AM on January 1 for set-up and breakdown.
     audience_relevance:
       - runners
       - walkers

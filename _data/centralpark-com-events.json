@@ -145,29 +145,6 @@
     "image_url": "https://d2az0yupc2akbm.cloudfront.net/vanguardistas.publicview/4.265.post124.dev315903263707/static/images/blank.png"
   },
   {
-    "title": "Columbus Circle Holiday Market 2026",
-    "url": "https://www.centralpark.com/events/columbus-circle-holiday-market/",
-    "source": "centralpark.com",
-    "description": "Find unique gifts and delicious treats while immersing yourself in the festive atmosphere at this holiday market, through December 31.",
-    "location": "Columbus Circle Holiday Market",
-    "coordinates": {
-      "lat": 40.7680793508236,
-      "lng": -73.98133756636
-    },
-    "tags": [
-      "Food & Drink",
-      "Free Events",
-      "Gift Shop",
-      "Holidays",
-      "Restaurants",
-      "Shopping",
-      "Winter",
-      "Winter Activities",
-      "Winter Attractions"
-    ],
-    "image_url": "https://www.centralpark.com/downloads/10932/download/columbus-circle-holiday-market.jpg?cb=5b4efa3983896d96d94171385a9b7427"
-  },
-  {
     "title": "Fishing at the Harlem Meer",
     "url": "https://www.centralpark.com/events/free-catch-release-fishing-harlem-meer/",
     "source": "centralpark.com",
@@ -354,9 +331,7 @@
       "Holidays",
       "Trees"
     ],
-    "image_url": "https://www.centralpark.com/downloads/10337/download/Bridle-Path-of-Central-Park.jpg?cb=4ea3a94b38e19e6ce42c66e397e5efa9",
-    "start_date": "2026-12-26T00:00:00",
-    "end_date": "2026-12-27T00:00:00"
+    "image_url": "https://www.centralpark.com/downloads/10337/download/Bridle-Path-of-Central-Park.jpg?cb=4ea3a94b38e19e6ce42c66e397e5efa9"
   },
   {
     "title": "Origami Holiday Tree at Museum of Natural History",

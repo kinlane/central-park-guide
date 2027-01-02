@@ -1,76 +1,6 @@
 {
   "events": [
     {
-      "id": "nycparks-parks-central-park-events-2026-12-27-central-park-benches-highlights-hike",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/27/central-park-benches-highlights-hike",
-      "title": "Central Park Benches Highlights Hike",
-      "start_date": "2026-12-27T13:00:00-05:00",
-      "end_date": "2026-12-27T14:30:00-05:00",
-      "location": "West 72nd and Central Park West",
-      "category": "Urban Park Rangers, Hiking",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-28-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/28/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-28T09:00:00-05:00",
-      "end_date": "2026-12-28T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-29-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/29/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-29T09:00:00-05:00",
-      "end_date": "2026-12-29T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-30-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/30/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-30T09:00:00-05:00",
-      "end_date": "2026-12-30T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2026-12-31-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/31/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2026-12-31T09:00:00-05:00",
-      "end_date": "2026-12-31T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2027-01-01-44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/01/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "start_date": "2027-01-01T09:00:00-05:00",
-      "end_date": "2027-01-01T17:00:00-05:00",
-      "location": "Arsenal",
-      "category": "Art",
-      "free": true
-    },
-    {
-      "id": "nycparks-parks-central-park-events-2027-01-01-new-years-day-hike1",
-      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/01/new-years-day-hike1",
-      "title": "New Year's Day Hike",
-      "start_date": "2027-01-01T11:00:00-05:00",
-      "end_date": "2027-01-01T13:00:00-05:00",
-      "location": "Entrance - East 60th Street and Fifth Avenue",
-      "category": "Urban Park Rangers",
-      "free": true
-    },
-    {
       "id": "nycparks-parks-central-park-events-2027-01-03-geology-central-park-rocks",
       "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/03/geology-central-park-rocks",
       "title": "Geology: Central Park Rocks!",
@@ -141,6 +71,26 @@
       "free": true
     },
     {
+      "id": "nycparks-parks-central-park-events-2027-01-21-opening-reception-of-nancy-murray-the-park-pack-at-the-arsen",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/21/opening-reception-of-nancy-murray-the-park-pack-at-the-arsen",
+      "title": "Opening Reception of Nancy Murray: The Park Pack at the Arsenal Gallery",
+      "start_date": "2027-01-21T18:00:00-05:00",
+      "end_date": "2027-01-21T20:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-01-22-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/22/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-22T09:00:00-05:00",
+      "end_date": "2027-01-22T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
       "id": "nycparks-parks-central-park-events-2027-01-24-birding-winter-waterfowl-on-the-east-side",
       "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/24/birding-winter-waterfowl-on-the-east-side",
       "title": "Birding: Winter Waterfowl on the East Side",
@@ -151,6 +101,56 @@
       "free": true
     },
     {
+      "id": "nycparks-parks-central-park-events-2027-01-25-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/25/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-25T09:00:00-05:00",
+      "end_date": "2027-01-25T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-01-26-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/26/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-26T09:00:00-05:00",
+      "end_date": "2027-01-26T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-01-27-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/27/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-27T09:00:00-05:00",
+      "end_date": "2027-01-27T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-01-28-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/28/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-28T09:00:00-05:00",
+      "end_date": "2027-01-28T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-01-29-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/29/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-01-29T09:00:00-05:00",
+      "end_date": "2027-01-29T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
       "id": "nycparks-parks-central-park-events-2027-01-30-birding-winter-waterfowl-on-the-west-side",
       "url": "https://www.nycgovparks.org/parks/central-park/events/2027/01/30/birding-winter-waterfowl-on-the-west-side",
       "title": "Birding: Winter Waterfowl on the West Side",
@@ -158,6 +158,106 @@
       "end_date": "2027-01-30T14:30:00-05:00",
       "location": "West 90th Street and Central Park West",
       "category": "Birding, Nature, Urban Park Rangers, Hiking",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-01-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/01/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-01T09:00:00-05:00",
+      "end_date": "2027-02-01T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-02-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/02/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-02T09:00:00-05:00",
+      "end_date": "2027-02-02T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-03-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/03/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-03T09:00:00-05:00",
+      "end_date": "2027-02-03T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-04-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/04/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-04T09:00:00-05:00",
+      "end_date": "2027-02-04T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-05-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/05/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-05T09:00:00-05:00",
+      "end_date": "2027-02-05T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-08-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/08/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-08T09:00:00-05:00",
+      "end_date": "2027-02-08T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-09-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/09/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-09T09:00:00-05:00",
+      "end_date": "2027-02-09T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-10-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/10/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-10T09:00:00-05:00",
+      "end_date": "2027-02-10T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-11-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/11/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-11T09:00:00-05:00",
+      "end_date": "2027-02-11T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-12-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/12/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-12T09:00:00-05:00",
+      "end_date": "2027-02-12T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
       "free": true
     },
     {
@@ -181,6 +281,46 @@
       "free": true
     },
     {
+      "id": "nycparks-parks-central-park-events-2027-02-15-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/15/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-15T09:00:00-05:00",
+      "end_date": "2027-02-15T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-16-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/16/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-16T09:00:00-05:00",
+      "end_date": "2027-02-16T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-17-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/17/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-17T09:00:00-05:00",
+      "end_date": "2027-02-17T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-18-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/18/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-18T09:00:00-05:00",
+      "end_date": "2027-02-18T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
       "id": "nycparks-parks-central-park-events-2027-02-18-kids-week-nature-exploration-for-kids",
       "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/18/kids-week-nature-exploration-for-kids",
       "title": "Kids Week: Nature Exploration for Kids",
@@ -188,6 +328,16 @@
       "end_date": "2027-02-18T14:00:00-05:00",
       "location": "Entrance - West 100 Street and Central Park West",
       "category": "Nature, Best for Kids, Urban Park Rangers, School Break: Spring Recess, Kids Week with the Urban Park Rangers",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-19-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/19/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-19T09:00:00-05:00",
+      "end_date": "2027-02-19T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
       "free": true
     },
     {
@@ -209,7 +359,117 @@
       "location": "West 72nd and Central Park West",
       "category": "Urban Park Rangers, Hiking",
       "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-22-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/22/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-22T09:00:00-05:00",
+      "end_date": "2027-02-22T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-23-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/23/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-23T09:00:00-05:00",
+      "end_date": "2027-02-23T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-24-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/24/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-24T09:00:00-05:00",
+      "end_date": "2027-02-24T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-25-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/25/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-25T09:00:00-05:00",
+      "end_date": "2027-02-25T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-02-26-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/02/26/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-02-26T09:00:00-05:00",
+      "end_date": "2027-02-26T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-01-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/01/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-01T09:00:00-05:00",
+      "end_date": "2027-03-01T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-02-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/02/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-02T09:00:00-05:00",
+      "end_date": "2027-03-02T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-03-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/03/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-03T09:00:00-05:00",
+      "end_date": "2027-03-03T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-04-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/04/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-04T09:00:00-05:00",
+      "end_date": "2027-03-04T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-05-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/05/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-05T09:00:00-05:00",
+      "end_date": "2027-03-05T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
+    },
+    {
+      "id": "nycparks-parks-central-park-events-2027-03-08-nancy-murray-the-park-pack",
+      "url": "https://www.nycgovparks.org/parks/central-park/events/2027/03/08/nancy-murray-the-park-pack",
+      "title": "Nancy Murray: The Park Pack",
+      "start_date": "2027-03-08T09:00:00-05:00",
+      "end_date": "2027-03-08T17:00:00-05:00",
+      "location": "Arsenal",
+      "category": "Art, Dogs",
+      "free": true
     }
   ],
-  "fetched_at": "2026-12-26T13:00:23Z"
+  "fetched_at": "2027-01-02T11:20:11Z"
 }
