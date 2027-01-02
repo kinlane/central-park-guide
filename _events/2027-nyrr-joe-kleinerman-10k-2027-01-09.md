@@ -18,7 +18,7 @@ place_categories:
   - "paths_and_drives"
   - "paths_and_drives"
   - "paths_and_drives"
-  - "event_venues"
+  - "paths_and_drives"
   - "meadows_and_lawns"
 image: "/assets/images/tags/race.png"
 description: "2027 NYRR Joe Kleinerman 10K at East Drive, 102nd Street Cross Drive, West Drive, Upper Loop, Lower Loop in Central Park."

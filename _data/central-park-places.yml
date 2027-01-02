@@ -638,6 +638,28 @@ paths_and_drives:
     location: Connects East Drive and West Drive at 102nd Street
     description: Internal cross drive linking the two main north-south drives, separating the upper and lower park loops.
 
+  - name: 72nd Street Cross Drive
+    type: cross drive
+    location: Mid-park at 72nd Street
+    description: Internal cross drive linking East Drive and West Drive at 72nd Street, passing over Bethesda Terrace. Not one of the four sunken crosstown transverses. The permit feed uses this name for the roadway also listed here as Terrace Drive.
+
+  - name: Lower Loop
+    type: drive/path
+    location: Southern section of the park
+    description: The lower 3-mile loop of the park drives, popular with runners. Runs from Columbus Circle south through the southern end and back.
+
+  - name: Central Park South Sidewalks
+    type: sidewalk/path
+    location: Southern border, 59th Street between 5th and 8th Avenues
+    description: Sidewalks along the southern perimeter of the park.
+
+  - name: Central Park West Sidewalks
+    type: sidewalk/path
+    alternate_names:
+      - Central Park West Sidewalks - 97th St to 110th St
+    location: Western border, Central Park West between 59th and 110th Streets
+    description: Sidewalks along the western perimeter of the park.
+
 # ---------------------------------------------------------------------------
 # NAMED ROCKS (Bouldering)
 # ---------------------------------------------------------------------------
@@ -1285,11 +1307,6 @@ event_venues:
     location: West side of the Lake, near Ladies' Pavilion
     description: Rocky promontory jutting into the Lake. Named for the herons that frequent the area.
 
-  - name: 72nd Street Cross Drive
-    type: transverse road
-    location: Mid-park at 72nd Street
-    description: One of the four sunken transverse roads crossing the park east-west.
-
   - name: Central Park Tennis Center
     type: tennis facility
     location: Mid-park, near 94th Street
@@ -1369,11 +1386,6 @@ event_venues:
     location: East side, behind the Metropolitan Museum of Art
     description: Open lawn area on the east side of the park adjacent to the Met.
 
-  - name: Central Park South Sidewalks
-    type: sidewalk/path
-    location: Southern border, 59th Street between 5th and 8th Avenues
-    description: Sidewalks along the southern perimeter of the park.
-
   - name: King Jagiello Plaza
     type: plaza
     alternate_names:
@@ -1394,11 +1406,6 @@ event_venues:
     type: lawn
     location: Mid-park, near 94th Street
     description: Lawn area adjacent to the Central Park Tennis Center.
-
-  - name: Lower Loop
-    type: drive/path
-    location: Southern section of the park
-    description: The lower 3-mile loop of the park drives, popular with runners. Runs from Columbus Circle south through the southern end and back.
 
   - name: Tennis Courts
     type: tennis facility
@@ -1480,13 +1487,6 @@ event_venues:
       - Central Park West & 72nd Street entrance
     location: West side at 72nd Street
     description: Major western entrance to the park near Strawberry Fields and the Imagine mosaic.
-
-  - name: Central Park West Sidewalks
-    type: sidewalk/path
-    alternate_names:
-      - Central Park West Sidewalks - 97th St to 110th St
-    location: Western border, Central Park West between 59th and 110th Streets
-    description: Sidewalks along the western perimeter of the park.
 
   - name: Central Park North
     type: perimeter street

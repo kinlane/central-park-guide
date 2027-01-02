@@ -15,7 +15,7 @@ place_categories:
   - "paths_and_drives"
   - "paths_and_drives"
   - "paths_and_drives"
-  - "event_venues"
+  - "paths_and_drives"
 image: "/assets/images/tags/race.png"
 description: "Nycruns Frozen Penguin 5K at 102nd Street Cross Drive, East Drive, West Drive in Central Park."
 event_id: "975639"
