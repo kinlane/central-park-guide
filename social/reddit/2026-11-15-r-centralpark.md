@@ -5,7 +5,7 @@ covers: 2026-11-15 to 2026-11-21
 status: DO NOT POST AS WRITTEN — two claims in it are false (see retractions below)
 link_included: false
 retractions:
-  - claim: "the loop is clear the whole week" (in the title and a body section)
+  - claim: '"the loop is clear the whole week" (in the title and a body section)'
     verdict: FALSE as of 2026-11-21
     why: >
       The Central Park Turkey Trot (permit 906222) was filed after the Nov 15
