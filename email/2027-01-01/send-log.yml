@@ -1,0 +1,58 @@
+- timestamp: '2027-01-02T12:43:46.320981+00:00'
+  to_name: Kin Lane
+  to_email: kinlane@gmail.com
+  format: combined
+  personas:
+  - cyclist
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - runner
+  - sports-fan
+  - theater-fan
+  - walker
+  - wellness-seeker
+  subject: "Central Park, Jan 2\u20138: the drives are clear all seven days, and a\
+    \ free geology walk on Sunday"
+  week_of: '2027-01-01'
+  status: sent
+- timestamp: '2027-01-02T12:43:57.274247+00:00'
+  to_name: Audrey Watters
+  to_email: mail@audreywatters.com
+  format: combined
+  personas:
+  - cyclist
+  - nature-lover
+  - runner
+  - walker
+  subject: "Central Park, Jan 2\u20138: nothing on the drives all week, and the first\
+    \ race of 2027 is now on the calendar"
+  week_of: '2027-01-01'
+  status: sent
+- timestamp: '2027-01-02T12:43:59.333647+00:00'
+  to_name: Marcia Naidoo
+  to_email: marcia@oceanicshipping.co.za
+  format: combined
+  personas:
+  - family
+  - music-fan
+  - nature-lover
+  - park-watcher
+  - sports-fan
+  - theater-fan
+  - walker
+  subject: "Central Park, Jan 2\u20138: a free geology walk Sunday, and the last week\
+    \ to see the wreath show"
+  week_of: '2027-01-01'
+  status: sent
+- timestamp: '2027-01-02T12:44:00.992868+00:00'
+  to_name: Dan Barahona
+  to_email: rdbarahona@gmail.com
+  format: combined
+  personas:
+  - park-watcher
+  subject: "Central Park Watcher's Digest, Jan 2\u20138: the two closures we dated\
+    \ in December expired on exactly the days we said"
+  week_of: '2027-01-01'
+  status: sent
